@@ -1,0 +1,77 @@
+.xiaoweapons {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+			gap: 10px;
+			
+}
+
+.xiaoweapons img {
+			width: 200px;
+			height: 200px;
+			border: 5px double green;
+			background-color: rgba(0,0,0,0.7);
+}
+
+.xiaoartif {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+			margin: 0px;
+}
+
+.xiaoartif img {
+			width: 200px;
+			height: 200px;
+			border: 5px double purple;
+			background-color: rgba(0,0,0,0.7);
+}
+
+.xiaoartif {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+}
+.xiaoartifacts img {
+			width: 100px;
+			height: 100px;
+			border: 5px double purple;
+			background-color: rgba(0,0,0,0.7);
+}
+
+.xiaoartifacts {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+}
+.xiaoartif img {
+			width: 100px;
+			height: 100px;
+}
+
+.center {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  width: 650px;
+  height: 400px;
+}
+#creds {
+			border: 5px outset #73beb0;
+			background-image: url('xcreds.jpg');
+			font-size: 17px;
+			background-size: cover;
+}
+.htwlink {
+    cursor: pointer;
+	
+}
+
+.htwlink:hover {
+    opacity: 0.8;
+}

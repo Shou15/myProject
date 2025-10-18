@@ -1,0 +1,66 @@
+.hutaoweapons {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+			gap: 40px;
+			
+}
+
+.hutaoweapons img {
+			width: 200px;
+			height: 200px;
+			border: 5px double red;
+			background-color: rgba(0,0,0,0.7);
+}
+
+.hutaoartiscwof {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+}
+
+.hutaoartiscwof img {
+			width: 150px;
+			height: 150px;
+			outline: rgba(255,255,0,0.5) dashed 3px;
+			border: 3px double red;
+			background-color: rgba(0,0,0,0.7);
+}
+
+.hutaoartisshime {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+}
+
+.hutaoartisshime img {
+			width: 150px;
+			height: 150px;
+			outline: rgba(255,255,0,0.5) dashed 3px;
+			border: 3px double red;
+			background-color: rgba(0,0,0,0.7);
+}
+#hutaotalent {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			align-items: center;
+}
+#creds {
+			border: 5px outset red;
+			background-image: url('creds.jpg');
+			font-size: 17px;
+			background-size: cover;
+			
+}
+#htwlink {
+    cursor: pointer;
+	
+}
+
+#htwlink:hover {
+    opacity: 0.6;
+}
